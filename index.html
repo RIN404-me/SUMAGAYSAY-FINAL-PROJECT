@@ -1,11 +1,255 @@
-<!DOCTYPE html>
+!<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Final Project Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  
+  <style type="text/tailwindcss">
+    @theme {
+      --color-ink: #17143A;
+      --color-paper: #FBFAFF;
+      --color-sakura: #FF5E9C;
+      --color-electric: #3D5AFE;
+      --color-sun: #FFD23F;
+      --color-mint: #7CF2C9;
+
+      --font-display: "Dela Gothic One", system-ui, sans-serif;
+      --font-body: "Zen Maru Gothic", system-ui, sans-serif;
+
+      --shadow-panel: 6px 6px 0 0 #17143A;
+      --shadow-pink: 8px 8px 0 0 #FF5E9C;
+      --shadow-blue: 8px 8px 0 0 #3D5AFE;
+    }
+  </style>
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    
+<body class="bg-paper text-ink font-body antialiased">
+
+  <!-- NAVBAR -->
+  <header class="sm:sticky top-0 z-50 bg-paper border-b-4 border-ink">
+    <div class="mx-auto max-w-6xl px-5 py-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
+      <a href="#top" class="font-display text-xl">RIN-EXE<span class="text-sakura">✦</span></a>
+      <nav aria-label="Main" class="flex flex-wrap gap-x-5 gap-y-1 font-bold">
+        <a href="#video" class="underline decoration-transparent decoration-[3px] underline-offset-4 hover:decoration-sakura">Intro</a>
+        <a href="#about" class="underline decoration-transparent decoration-[3px] underline-offset-4 hover:decoration-sakura">About</a>
+        <a href="#skills" class="underline decoration-transparent decoration-[3px] underline-offset-4 hover:decoration-sakura">Skills</a>
+        <a href="#projects" class="underline decoration-transparent decoration-[3px] underline-offset-4 hover:decoration-sakura">Projects</a>
+        <a href="#exhibit" class="underline decoration-transparent decoration-[3px] underline-offset-4 hover:decoration-sakura">Exhibit</a>
+        <a href="#contact" class="underline decoration-transparent decoration-[3px] underline-offset-4 hover:decoration-sakura">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="top" class="dots relative overflow-hidden border-b-4 border-ink">
+      <div class="mx-auto max-w-6xl px-5 py-14 md:py-20 grid md:grid-cols-12 gap-12 items-center">
+
+        <div class="md:col-span-7 fadein">
+          <p class="toptext inline-block bg-white border-4 border-ink px-4 py-2 font-bold">Hi, I’m</p>
+          <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl leading-[0.95] mt-6">Rain Nicoli<br>Sumagaysay</h1>
+         
+          <p class="mt-6 max-w-lg text-lg leading-relaxed">A first-year IT student from Roxas City who loves playing & making games, testing systems and discovering the world of computers.</p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#projects" class="inline-block border-[3px] border-ink px-[22px] py-[11px] font-bold transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 bg-sakura text-ink shadow-[4px_4px_0_0_#17143A]">See my projects</a>
+            <a href="#contact" class="inline-block border-[3px] border-ink px-[22px] py-[11px] font-bold transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 bg-white text-ink shadow-[4px_4px_0_0_#17143A]">Contact me</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-5 fadein-2">
+          <div class="relative mx-auto w-64 sm:w-72 md:w-full max-w-sm rotate-2 mb-4">
+            <img src="images/Profile Picture.png" alt="Profile photo of Nic" width="480" height="560" class="w-full h-auto border-4 border-ink bg-sun shadow-pink">
+            <p class="absolute -bottom-4 -left-3 bg-electric text-white font-bold px-4 py-2 border-4 border-ink -rotate-3">IT student, Roxas City</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIDEO INTRODUCTION -->
+    <section id="video" class="mx-auto max-w-4xl px-5 py-16 md:py-20">
+      <h2 class="h2">Meet me in 30 seconds <span class="tag">自己紹介</span></h2>
+      <div class="mt-8 border-4 border-ink bg-ink shadow-blue">
+        <video controls preload="metadata" playsinline class="w-full aspect-video">
+          <source src="videos/video.mp4" type="video/mp4">
+          Your browser can’t play this video. <a href="videos/video.mp4" class="underline">Download it instead</a>.
+        </video>
+      </div>
+     
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="bg-white border-y-4 border-ink">
+      <div class="mx-auto max-w-6xl px-5 py-16 md:py-20 grid md:grid-cols-12 gap-10">
+
+        <div class="md:col-span-7">
+          <h2 class="h2">About me <span class="tag">プロフィール</span></h2>
+          <div class="mt-8 space-y-5 text-lg leading-relaxed max-w-prose">
+            <p>I’m a first-year IT student at Filamer Christian University in Roxas City, Capiz. A President of the FCU:CYBER Organization at our school.I got into tech because I love understanding how computers work.</p>
+            
+            <p>Right now I’m learning front-end development with HTML, CSS, and  Tailwind, prototyping in Figma, and tinkering with Arduino and Linux on the side. What drives me is making things that feel personal and that people can actually use.</p>
+          </div>
+        </div>
+
+        <div class="md:col-span-5 self-start border-4 border-ink bg-mint shadow-panel p-6 md:mt-14">
+          <h3 class="font-display text-xl">When I’m not coding</h3>
+          <ul class="mt-4 flex flex-wrap gap-2">
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Anime</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Music</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Moon and stars</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">DIY electronics</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MY SKILLS -->
+    <section id="skills" class="mx-auto max-w-6xl px-5 py-16 md:py-20">
+      <h2 class="h2">Skills and tools <span class="tag">スキル</span></h2>
+      <div class="mt-10 grid md:grid-cols-3 gap-8">
+
+        <div class="border-4 border-ink bg-white shadow-panel">
+          <h3 class="font-display text-xl px-5 py-3 border-b-4 border-ink bg-sakura">Design</h3>
+          <ul class="p-5 flex flex-wrap gap-2">
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Figma</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">UI and GUI design</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Game narrative</li>
+          </ul>
+        </div>
+
+        <div class="border-4 border-ink bg-white shadow-panel">
+          <h3 class="font-display text-xl px-5 py-3 border-b-4 border-ink bg-electric text-white">Front-end</h3>
+          <ul class="p-5 flex flex-wrap gap-2">
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">HTML</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">CSS</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Tailwind CSS</li>
+          </ul>
+        </div>
+
+        <div class="border-4 border-ink bg-white shadow-panel">
+          <h3 class="font-display text-xl px-5 py-3 border-b-4 border-ink bg-sun">Tools and exploring</h3>
+          <ul class="p-5 flex flex-wrap gap-2">
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Roblox Studio</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Arduino</li>
+            <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Linux (Kali)</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MY PROJECTS -->
+    <section id="projects" class="bg-[#EEF0FF] border-y-4 border-ink">
+      <div class="mx-auto max-w-6xl px-5 py-16 md:py-20">
+        <h2 class="h2">Projects <span class="tag">作品</span></h2>
+        <div class="mt-12 space-y-16">
+
+          <!-- project 1 -->
+          <div class="grid md:grid-cols-2 gap-6 md:gap-12 items-center">
+            <img src="images/Sea & Explore.png" alt="Screenshot of the Sea and Explore game interface" width="800" height="500" loading="lazy" class="w-full h-auto border-4 border-ink shadow-panel">
+            <div>
+              <h3 class="font-display text-2xl md:text-3xl leading-tight">Sea &amp; Explore: Legend of the Golden Ship</h3>
+              <p class="mt-4 leading-relaxed">A fishing-adventure game set in Capiz. Players collect five fragments of the Dakong Lingganay, a real historical bell, with a Sirena as their guide. Entered in AI Game On! 2026.</p>
+              <p class="mt-3"><strong>My role:</strong> game concept, narrative, GUI design and proposal writing, in a team of three.</p>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Roblox Studio</li>
+                <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Figma</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- project 2 -->
+          <div class="grid md:grid-cols-2 gap-6 md:gap-12 items-center">
+            <img src="images/Hydrowatch-Aquagaurd.png" alt="Slide from the AquaGuard flood early-warning concept" width="800" height="500" loading="lazy" class="w-full h-auto border-4 border-ink shadow-panel md:order-2">
+            <div class="md:order-1">
+              <h3 class="font-display text-2xl md:text-3xl leading-tight">AquaGuard - HYDROWATCH</h3>
+              <p class="mt-4 leading-relaxed">A low-cost flood early-warning concept for flood-prone barangays. River and rainfall sensors send readings over LoRa to a barangay base station that sounds a local siren, even when power or signal is out. Prepared for the Philippine Startup Challenge XI.</p>
+              <p class="mt-3"><strong>My role:</strong> concept note and presentation deck.</p>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Concept paper</li>
+                <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Slide deck</li>
+                <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Concept stage</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- project 3 -->
+          <div class="grid md:grid-cols-2 gap-6 md:gap-12 items-center">
+            <img src="images/ITBPM.png" alt="Screenshot of the NextGen IT-BPM support system prototype" width="800" height="500" loading="lazy" class="w-full h-auto border-4 border-ink shadow-panel">
+            <div>
+              <h3 class="font-display text-2xl md:text-3xl leading-tight">NextGen IT-BPM Support System</h3>
+              <p class="mt-4 leading-relaxed">A clickable support-desk prototype themed as Hogwarts University, with a Tier 0 help bot, an agent queue and ticket detail screens. It’s now being turned into a front-end website.</p>
+              <p class="mt-3"><strong>My role:</strong> UI/UX design in a group project (Group 3, CTRL Fix).</p>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">Figma</li>
+                <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">HTML</li>
+                <li class="inline-block bg-white border-2 border-ink rounded-full px-[14px] py-[3px] font-bold text-sm">CSS</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MY EXHIBIT EXPERIENCE -->
+    <section id="exhibit" class="mx-auto max-w-6xl px-5 py-16 md:py-20">
+      <h2 class="h2">My exhibit experience <span class="tag">展示</span></h2>
+
+      
+      <div class="mt-10 grid md:grid-cols-3 gap-8">
+
+        <div class="border-4 border-ink bg-white shadow-panel">
+          <img src="images/exhibit3.jpg" alt="Me at the exhibit" width="800" height="600" loading="lazy" class="w-full h-auto aspect-[4/3] object-cover border-b-4 border-ink">
+          <p class="p-4 font-bold">TechnoPlus photo Booth</p>
+        </div>
+
+        <div class="border-4 border-ink bg-white shadow-panel">
+          <img src="images/exhibit2.jpg" alt="Our group booth at the exhibit" width="800" height="600" loading="lazy" class="w-full h-auto aspect-[4/3] object-cover border-b-4 border-ink">
+          <p class="p-4 font-bold">Pokemon Battle with Joshua</p>
+        </div>
+
+        <div class="border-4 border-ink bg-white shadow-panel">
+          <img src="images/exhibit1.jpg" alt="Visitors looking at our project" width="800" height="600" loading="lazy" class="w-full h-auto aspect-[4/3] object-cover border-b-4 border-ink">
+          <p class="p-4 font-bold">Selfie with the Team</p>
+        </div>
+
+      </div>
+
+      <div class="mt-12 border-4 border-ink bg-mint shadow-panel p-6 md:p-8 max-w-3xl">
+        <h3 class="font-display text-xl md:text-2xl">My Experience</h3>
+       
+        <p class="mt-4 text-lg leading-relaxed">As our whole exhibit visit concluded, I reflected on the exciting projects our seniors had made. My favorite exhibit was the pokemon face scan battle by team BANFANGBENG. The whole game was interesting from the very start, it is also very interactive. I love how we use our gestures to pick attacks and pokemon. What I found surprising was that I got hooked in playing the game even though it's so simple, and I learned that a game can be fun even if it's not very complex. Because what matters is how it connects with the players and creates an engaging experience. What i want to create in the future is a game just like this but a little bit more wider in terms of what you can do inside it. </p>
+      </div>
+    </section>
+
+    <!-- MY CONTACTS -->
+    <section id="contact" class="bg-ink text-white">
+      <div class="mx-auto max-w-4xl px-5 py-16 md:py-20 text-center">
+        <h2 class="font-display text-3xl md:text-5xl leading-tight">Let’s build something good together.</h2>
+        <p class="mt-5 text-lg">Got a project, a question, or just want to say hi? I’d love to hear from you.</p>
+        
+        <ul class="mt-9 flex flex-wrap justify-center gap-4">
+          <li><a href="mailto:rainnicolisumagaysay@gmail.com" class="inline-block border-[3px] border-white px-[22px] py-[11px] font-bold transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 bg-sun text-ink shadow-[4px_4px_0_0_#FF5E9C]">Email me</a></li>
+          <li><a href="https://github.com/RIN404-me" target="_blank" rel="noopener" class="inline-block border-[3px] border-white px-[22px] py-[11px] font-bold transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 bg-white text-ink shadow-[4px_4px_0_0_#FF5E9C]">GitHub</a></li>
+          <li><a href="https://www.facebook.com/rainnicoli.sumagaysay" target="_blank" rel="noopener" class="inline-block border-[3px] border-white px-[22px] py-[11px] font-bold transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 bg-white text-ink shadow-[4px_4px_0_0_#FF5E9C]">Facebook</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+
 </body>
 </html>
